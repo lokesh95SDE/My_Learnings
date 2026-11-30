@@ -1,0 +1,103 @@
+Task: Diagnose VS Code Robot Framework / RobotCode Setup
+
+Act as a Senior Python Automation Framework Engineer and VS Code configuration specialist.
+
+My environment
+
+- OS: Windows 11
+- IDE: Visual Studio Code
+- Project: robot-framework-1
+- Extension: RobotCode 2.8.0
+- Python version intended: Python 3.15
+- Framework: Robot Framework
+- Project contains multiple ".robot" files and resource files.
+
+Current issue
+
+RobotCode displays:
+
+"Found a Robot Framework project in 'robot-framework-1', but its Python interpreter 'C:\pycharmRobot\Python315\python.exe' no longer exists or cannot be started."
+
+It also displays:
+
+- Robot Framework Version: Unknown / Not installed
+- Robocop Version: Not installed
+- Configuration Profiles: None
+
+Another Python interpreter appeared in the VS Code picker:
+
+C:\Program Files\Python315\python.exe
+
+Phase 1: Read-only investigation
+
+Do not modify anything yet.
+
+1. Identify all installed Python interpreters.
+2. Verify which Python 3.15 executable actually exists.
+3. Execute each valid interpreter and check whether it starts.
+4. Check pip availability.
+5. Check whether Robot Framework is installed in each environment.
+6. Inspect:
+   - ".vscode/settings.json"
+   - ".code-workspace" files, if present
+   - "robot.toml"
+   - "pyproject.toml"
+   - "requirements.txt"
+7. Find obsolete Python interpreter paths.
+8. Check for deprecated "robotcode.python" settings.
+9. Check whether Python and RobotCode VS Code extensions are installed and enabled.
+10. Identify why RobotCode cannot start its language server.
+
+Phase 2: Report
+
+Give me:
+
+- Root cause
+- Correct Python executable path
+- Robot Framework installation status
+- Configuration files that need changes
+- Exact commands required to fix the issue
+
+Safety constraints
+
+- Do not modify ".robot" test cases.
+- Do not modify resource files.
+- Do not upgrade or downgrade Python.
+- Do not uninstall existing packages.
+- Do not change global Python environment variables.
+- Do not install packages without asking me.
+- Do not overwrite existing VS Code configurations.
+- Preserve all existing project dependencies.
+
+Stop after the diagnosis and wait for my approval before making changes.
+
+
+
+
+
+
+
+The diagnosis is complete. Now fix the VS Code Robot Framework setup.
+
+Requirements:
+
+1. Use the verified existing Python 3.15 interpreter.
+2. Correct the obsolete interpreter reference.
+3. Configure the VS Code workspace to use the correct Python environment.
+4. Remove obsolete "robotcode.python" overrides only if confirmed necessary.
+5. Install Robot Framework only if missing, and only after showing me the exact installation command and getting my approval.
+6. Preserve existing project dependencies.
+7. Do not change Robot Framework test cases or resource files.
+8. Do not modify unrelated project settings.
+
+After fixing, verify:
+
+- Python interpreter starts successfully.
+- Python version is 3.15.
+- "python -m pip show robotframework" succeeds.
+- "python -m robot --version" succeeds.
+- RobotCode recognizes the interpreter.
+- RobotCode recognizes the Robot Framework version.
+- Language server starts without errors.
+
+Provide a summary of every file changed, every command executed, and any remaining manual VS Code steps.
