@@ -2,3 +2,12 @@ Language Rating Primary LoadRunner Protocols Why It Gets This Rating
 C 5 / 5 Web (HTTP/HTML), Citrix, Winsock, SAP, Oracle The Industry Standard. Fastest execution speed, lowest memory footprint per Vuser, and supported across almost all legacy and core protocols. Most enterprise frameworks are built in C.
 JavaScript 4.5 / 5 TruClient, DevWeb, Web (HTTP/HTML) Best for Modern Apps. Essential for browser-level TruClient scripts and the lightweight DevWeb protocol. Easier JSON parsing and modern syntax compared to C.
 Java 3.5 / 5 Java Vuser, Java over HTTP, JMS Best for Backend/Middleware. Ideal when testing custom Java-based client-server apps or reusing existing Java JARs/SDKs for encryption and payload generation. Slightly heavier memory footprint than C.
+
+
+
+
+Factor QA Automation / Performance Tester Core Developer
+Primary Ownership Primary Owner (80–90% of cases) Secondary / Consulted (10–20% of cases)
+Mindset & Focus End-to-end user journeys, realistic think times, pacing, SLA validation, and breaking the system under production-like load. Component-level speed, clean code, and happy-path API behavior; often overlooks realistic user concurrency patterns.
+Core Strengths Correlation (handling dynamic session IDs/tokens), parameterization, workload modeling, and bottleneck analysis in Controller/Analysis. Deep knowledge of internal APIs, custom encryption/hashing algorithms, and microservice payloads.
+Best Fit Protocols Web (HTTP/HTML), TruClient, SAP/Citrix, and full-stack user scenarios. DevWeb (JavaScript), Java Vuser, or unit/component-level API load tests (e.g., k6, JMeter in CI/CD).
